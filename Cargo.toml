@@ -4,3 +4,6 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
+
+[dev-dependencies]
+attos-dst = { git = "https://github.com/atto-os/atto-os-dst", rev = "9a1390395229215f736692218bc5a3a6df7b4041" }
